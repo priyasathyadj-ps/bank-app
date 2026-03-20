@@ -11,9 +11,11 @@ public class AccountService {
 
     public Account create(Account acc) {
         return repo.save(acc);
-
-
-
     }
+
+    public Account get(Long id){
+        return repo.findById(id).orElseThrow();
+        }
+        
 
 }
